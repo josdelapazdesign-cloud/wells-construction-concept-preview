@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Wells Construction Company, Inc., Salem, VA: underground water, storm and sanitary sewer line installation in the Roanoke Valley since 2001.">
+  <title>Wells Construction Co., Inc. | Underground Utility Contractor in Salem, VA</title>
+  <style>
+    :root {
+      --accent: #ca8a04;
+      --accent-dark: #854d0e;
+      --accent-soft: #fef9c3;
+      --dark: #1f2933;
+      --dark-2: #293542;
+      --ink: #1a202c;
+      --muted: #4a5568;
+      --surface: #f6f7f9;
+      --border: #e2e8f0;
+      --gold: #facc15;
+      --head: Georgia, 'Times New Roman', serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.65; }
+    h1, h2, h3 { font-family: var(--head); line-height: 1.2; margin-top: 0; }
+    img { max-width: 100%; display: block; }
+    a { color: var(--accent-dark); }
+    .preview-banner { background: #111827; color: #d1d5db; font-size: 12px; text-align: center; padding: 6px 12px; letter-spacing: 0.02em; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+    header.site-header { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; flex-wrap: wrap; }
+    .nav-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .nav-logo { max-height: 54px; width: auto; object-fit: contain; }
+    .logo-pill { background: #fff; padding: 4px 8px; border-radius: 6px; }
+    .nav-wordmark { font-family: var(--head); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
+    .nav-links { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.95rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--ink); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 8px; font-weight: 600; text-decoration: none; transition: transform 0.15s ease, background 0.15s ease; font-size: 0.95rem; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,0.65); color: #fff; }
+    .btn-outline:hover { background: rgba(255,255,255,0.12); }
+    .hero { position: relative; background: var(--dark); color: #fff; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; opacity: 0.28; }
+    .hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--dark) 20%, rgba(0,0,0,0.35) 100%); }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; padding: 76px 0; }
+    .eyebrow { text-transform: uppercase; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; color: var(--accent); margin: 0 0 10px; }
+    .hero .eyebrow { color: var(--gold); }
+    .hero h1 { font-size: clamp(2rem, 4.2vw, 3.2rem); margin-bottom: 16px; color: #fff; }
+    .hero-sub { font-size: 1.08rem; color: rgba(255,255,255,0.88); margin-bottom: 26px; max-width: 580px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+    .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+    .chip { font-size: 0.8rem; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); color: #f3f4f6; padding: 5px 12px; border-radius: 999px; }
+    .hero-media { border-radius: 14px; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.16); background: #fff; }
+    .hero-media img { width: 100%; height: 390px; object-fit: cover; }
+    .hero-media.contain img { object-fit: contain; height: auto; padding: 18px; }
+    .stats { background: var(--dark-2); color: #fff; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 26px 0; text-align: center; }
+    .stat strong { display: block; font-family: var(--head); font-size: 1.6rem; color: var(--gold); }
+    .stat span { font-size: 0.88rem; color: rgba(255,255,255,0.82); }
+    .section { padding: 76px 0; }
+    .section-alt { background: var(--surface); }
+    .section h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin-bottom: 14px; }
+    .lead { color: var(--muted); max-width: 720px; font-size: 1.05rem; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 10px rgba(15,23,42,0.04); display: flex; flex-direction: column; }
+    .card-img-wrap { height: 190px; overflow: hidden; background: #edf2f7; }
+    .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .card-body { padding: 22px; flex: 1; }
+    .card-icon { width: 46px; height: 46px; border-radius: 10px; background: var(--accent-soft); color: var(--accent-dark); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; margin-bottom: 14px; }
+    .card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.93rem; }
+    .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 44px; align-items: start; }
+    .about-photo { border-radius: 14px; overflow: hidden; box-shadow: 0 12px 30px rgba(15,23,42,0.12); margin-top: 22px; }
+    .about-photo img { width: 100%; height: 320px; object-fit: cover; }
+    .contact-box { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 30px; box-shadow: 0 10px 30px rgba(15,23,42,0.06); }
+    .contact-list { list-style: none; padding: 0; margin: 16px 0 0; }
+    .contact-list li { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
+    .contact-list li:last-child { border-bottom: none; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-top: 30px; }
+    .gal-item { margin: 0; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+    .gal-item img { width: 100%; height: 200px; object-fit: cover; }
+    .gal-item figcaption { padding: 10px 14px; font-size: 0.85rem; color: var(--muted); }
+    .cred-row { display: flex; align-items: center; gap: 22px; margin-top: 24px; flex-wrap: wrap; }
+    .cred-badge { height: 56px; width: auto; object-fit: contain; background: #fff; border-radius: 6px; }
+    .pill-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; padding: 0; list-style: none; }
+    .pill-list li { background: #fff; border: 1px solid var(--border); padding: 8px 14px; border-radius: 999px; font-size: 0.92rem; }
+    .cta-band { background: var(--dark); color: #fff; padding: 64px 0; text-align: center; }
+    .cta-band h2 { color: #fff; margin-bottom: 10px; }
+    .cta-band p { color: rgba(255,255,255,0.84); max-width: 600px; margin: 0 auto 24px; }
+    footer { background: #0b0f17; color: #94a3b8; padding: 30px 0; font-size: 0.88rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    footer a { color: #e2e8f0; text-decoration: none; }
+    .footer-note { width: 100%; font-size: 0.78rem; color: #64748b; margin-top: 6px; }
+    @media (max-width: 860px) {
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .hero-grid { padding: 52px 0; }
+      .hero-media img { height: 280px; }
+      .nav-links { display: none; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; padding: 26px 0; }
+    .stat { text-align: center; }
+    .stat strong { display: block; font-family: var(--head); font-size: 1.6rem; color: var(--gold); }
+    .stat span { font-size: 0.9rem; color: rgba(255,255,255,0.82); }
+    .section { padding: 72px 0; }
+    .section.alt { background: var(--surface); }
+    .section h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin-bottom: 12px; }
+    .lead { color: var(--muted); max-width: 760px; font-size: 1.05rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px; margin-top: 32px; }
+    .quote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 30px; }
+    .quote { background: #fff; border-left: 4px solid var(--accent); border-radius: 10px; padding: 20px 22px; box-shadow: 0 2px 10px rgba(15,23,42,0.05); }
+    .quote p { margin: 0 0 10px; font-style: italic; color: var(--ink); }
+    .quote cite { font-style: normal; font-size: 0.88rem; color: var(--muted); font-weight: 600; }
+    .two-col-list { columns: 2; column-gap: 40px; margin-top: 18px; padding-left: 20px; color: var(--muted); }
+    .two-col-list li { margin-bottom: 6px; break-inside: avoid; }
+    .logo-dark { background: #000; border-radius: 8px; padding: 4px 8px; }
+    @media (max-width: 860px) { .two-col-list { columns: 1; } }
+  </style>
+</head>
+<body>
+  <div class="preview-banner">Concept preview, not affiliated with Wells Construction Co., Inc.</div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand"><span class="nav-wordmark" style="font-size:1.3rem;">Wells Construction Co., Inc.</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="tel:5402047655" class="btn btn-primary">Call 540-204-7655</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg"><img src="./assets/volvo-excavator.jpg" alt=""></div>
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Salem, Virginia &middot; Roanoke Valley</p>
+          <h1>Underground Utility Installation Done the Old Fashioned Way</h1>
+          <p class="hero-sub">Wells Construction Company, Inc. specializes in the installation of underground water, storm and sanitary sewer lines, working on utility projects both large and small in and around the Roanoke Valley in South Western Virginia.</p>
+          <div class="hero-actions">
+            <a href="tel:5402047655" class="btn btn-primary">Call 540-204-7655</a>
+            <a href="mailto:jb.wellsconco@privategarden.org" class="btn btn-outline">Email Us</a>
+          </div>
+          <div class="chips"><span class="chip">In Business Since 2001</span><span class="chip">Virginia Class A Contractor</span><span class="chip">Fully Bonded &amp; Insured</span></div>
+        </div>
+        <div class="hero-media">
+          <img src="./assets/volvo-excavator.jpg" alt="Wells Construction utility contractor excavator on a job site">
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><strong>2001</strong><span>In business since</span></div>
+        <div class="stat"><strong>Class A</strong><span>Virginia contractor license #2705-095257A</span></div>
+        <div class="stat"><strong>Bonded</strong><span>Fully bonded and insured</span></div>
+        <div class="stat"><strong>Municipal</strong><span>&amp; private utility projects</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <p class="eyebrow">Services</p>
+        <h2>Specializing in Underground Utility Installation</h2>
+        <div class="cards-grid">
+          <article class="card"><div class="card-body"><h3>Water Lines</h3><p>Installation of underground water lines, waterline replacements and waterline extensions for municipal and private clients.</p></div></article>
+          <article class="card"><div class="card-body"><h3>Storm Sewer</h3><p>Storm sewer installation and storm water management projects for communities, schools and commercial sites.</p></div></article>
+          <article class="card"><div class="card-body"><h3>Sanitary Sewer</h3><p>Sanitary sewer lines and sewer extensions for subdivisions, counties and municipalities.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Municipal Projects</p>
+          <h2>Public Utility Work</h2>
+          <ul class="two-col-list" style="columns:1;">
+            <li>Church, Brown &amp; Lucas Streets Storm Sewer, Christiansburg VA</li>
+            <li>Ridgecrest Waterline Replacement, WVWA, Roanoke County VA</li>
+            <li>Glenvar High School Expansion, Roanoke County VA</li>
+            <li>Garden City Blvd Waterline Extension, WVWA, Roanoke VA</li>
+            <li>Rolling Hills Water Line, Pulaski County, VA</li>
+            <li>Clifton Forge Water Meter Installation, Clifton Forge VA</li>
+            <li>Blacksburg Fire Station, Blacksburg VA</li>
+            <li>Virginia Western Community College, Storm Water Management, Roanoke VA</li>
+            <li>Red Lane Water Line Extension, Salem, VA</li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Private Work</p>
+          <h2>Subdivisions, Churches &amp; Commercial Sites</h2>
+          <ul class="two-col-list" style="columns:1;">
+            <li>Sanderson Ridge Subdivision, Botetourt County VA</li>
+            <li>Mt. Regis Medical Center, Salem VA</li>
+            <li>Dynax Mfg. Expansion, Roanoke, VA</li>
+            <li>The Retreat Apartments, Blacksburg VA</li>
+            <li>Altamira Subdivision, Botetourt County VA</li>
+            <li>Fiddlers Green Subdivision, Blacksburg VA</li>
+            <li>North Oaks Subdivision, Salem, VA</li>
+            <li>Grandin Court Baptist Church Addition, Roanoke VA</li>
+            <li>Shiloh Baptist Church, Salem VA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About Us</p>
+          <h2>Proud to Put Our Name and Reputation on Every Project</h2>
+          <p>We have been in business since 2001 working on utility projects both large and small in and around the Roanoke Valley in South Western Virginia. We pride ourselves in doing business the &ldquo;old fashioned way&rdquo; where we are proud to put our name and reputation on each and every project.</p>
+          <p>Our President, Charlie Wells has been in this industry his entire working life and has built a team of experienced and talented people. His hands-on management style keeps him closely involved in the daily operations. His enthusiasm and willingness to work with owners, contractors, engineers and architects has made us one of the &ldquo;go to&rdquo; companies in this area when you want the job done right and on time!</p>
+          <ul class="pill-list"><li>Virginia Class A Contractor License # 2705-095257A</li><li>Fully Bonded and Insured</li></ul>
+        </div>
+        <aside class="contact-box" id="contact">
+          <p class="eyebrow">Contact</p>
+          <h3>Wells Construction Co., Inc.</h3>
+          <ul class="contact-list">
+            <li><strong>Physical Location:</strong> 3327 Shawnee Drive, Salem, VA 24153</li>
+            <li><strong>Mailing Address:</strong> P.O. Box 1067, Vinton, VA 24179</li>
+            <li><strong>Voice &amp; Fax:</strong> <a href="tel:5402047655">540-204-7655</a></li>
+            <li><strong>Email:</strong> <a href="mailto:jb.wellsconco@privategarden.org">jb.wellsconco@privategarden.org</a></li>
+            <li><strong>Charles S. Wells, President:</strong> <a href="tel:5403099650">540-309-9650</a></li>
+            <li><strong>Jeff Beckner, Business / Risk Manager:</strong> 540-204-7655</li>
+          </ul>
+          <div style="margin-top:20px;"><a href="tel:5402047655" class="btn btn-primary" style="width:100%;">Call 540-204-7655</a></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2>Planning a Water, Storm or Sanitary Sewer Project?</h2>
+        <p>Contact Wells Construction Co., Inc. at 540-204-7655.</p>
+        <div class="hero-actions" style="justify-content:center; margin-bottom:0;">
+          <a href="tel:5402047655" class="btn btn-primary">Call 540-204-7655</a>
+          <a href="mailto:jb.wellsconco@privategarden.org" class="btn btn-outline">Email Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Wells Construction Co., Inc.</strong> &middot; 3327 Shawnee Drive, Salem, VA 24153</div>
+      <div><a href="tel:5402047655">540-204-7655</a> &middot; <a href="mailto:jb.wellsconco@privategarden.org">jb.wellsconco@privategarden.org</a></div>
+      <div class="footer-note">Concept preview, not affiliated. Prepared as a design proposal only.</div>
+    </div>
+  </footer>
+</body>
+</html>
